@@ -1,0 +1,20 @@
+THRESHOLD = -0.25
+
+SCAN_INTERVAL = 60
+
+ADMIN_IDS = [
+    422327043,
+    562716903
+]
+
+BOT_TOKEN = "8986118221:AAG6gQCYY87hFKtIqz1oa4pDIJxMpgzpAiw"
+ALERT_TIMES = [
+    "02:30",
+    "06:30",
+    "10:30",
+    "14:30",
+    "18:30",
+    "22:30"
+]
+
+ALERT_DURATION = 30
